@@ -1,0 +1,384 @@
+{
+  "vocabulary": [
+    {
+      "id": "voc-buch-noun",
+      "level": "A1_1",
+      "lemma": "Buch",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "ipa": "[buːx]",
+      "respelling": "BOOKH",
+      "meaning": "book",
+      "plural": {
+        "kind": "COUNT",
+        "forms": [
+          "Bücher"
+        ]
+      }
+    },
+    {
+      "id": "voc-bus-noun",
+      "level": "A1_1",
+      "lemma": "Bus",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "ipa": "[bʊs]",
+      "respelling": "BUS",
+      "meaning": "bus",
+      "plural": {
+        "kind": "COUNT",
+        "forms": [
+          "Busse"
+        ]
+      }
+    },
+    {
+      "id": "voc-bett-noun",
+      "level": "A1_1",
+      "lemma": "Bett",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "ipa": "[bɛt]",
+      "respelling": "BEHT",
+      "meaning": "bed",
+      "plural": {
+        "kind": "COUNT",
+        "forms": [
+          "Betten"
+        ]
+      }
+    },
+    {
+      "id": "voc-hund-noun",
+      "level": "A1_1",
+      "lemma": "Hund",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "ipa": "[hʊnt]",
+      "respelling": "HUNT",
+      "meaning": "dog",
+      "plural": {
+        "kind": "COUNT",
+        "forms": [
+          "Hunde"
+        ]
+      }
+    },
+    {
+      "id": "voc-tuer-noun",
+      "level": "A1_1",
+      "lemma": "Tür",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "ipa": "[tyːɐ̯]",
+      "respelling": "TUUE(r)",
+      "meaning": "door",
+      "plural": {
+        "kind": "COUNT",
+        "forms": [
+          "Türen"
+        ]
+      }
+    },
+    {
+      "id": "voc-auto-noun",
+      "level": "A1_1",
+      "lemma": "Auto",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "ipa": "[ˈaʊ̯to]",
+      "respelling": "OW-toh",
+      "meaning": "car",
+      "plural": {
+        "kind": "COUNT",
+        "forms": [
+          "Autos"
+        ]
+      }
+    },
+    {
+      "id": "voc-tisch-noun",
+      "level": "A1_1",
+      "lemma": "Tisch",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "ipa": "[tɪʃ]",
+      "respelling": "TIHSH",
+      "meaning": "table",
+      "plural": {
+        "kind": "COUNT",
+        "forms": [
+          "Tische"
+        ]
+      }
+    },
+    {
+      "id": "voc-stadt-noun",
+      "level": "A1_1",
+      "lemma": "Stadt",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "ipa": "[ʃtat]",
+      "respelling": "SHTAHT",
+      "meaning": "town or city",
+      "plural": {
+        "kind": "COUNT",
+        "forms": [
+          "Städte"
+        ]
+      }
+    },
+    {
+      "id": "voc-uhr-noun",
+      "level": "A1_1",
+      "lemma": "Uhr",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "ipa": "[uːɐ̯]",
+      "respelling": "OO(r)",
+      "meaning": "clock or watch",
+      "plural": {
+        "kind": "COUNT",
+        "forms": [
+          "Uhren"
+        ]
+      }
+    },
+    {
+      "id": "voc-fenster-noun",
+      "level": "A1_1",
+      "lemma": "Fenster",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "ipa": "[ˈfɛnstɐ]",
+      "respelling": "FEHNS-tuh",
+      "meaning": "window",
+      "plural": {
+        "kind": "COUNT",
+        "forms": [
+          "Fenster"
+        ]
+      }
+    },
+    {
+      "id": "voc-strasse-noun",
+      "level": "A1_1",
+      "lemma": "Straße",
+      "partOfSpeech": "noun",
+      "article": "die",
+      "ipa": "[ˈʃtʁaːsə]",
+      "respelling": "SHTRAAH-suh",
+      "meaning": "street",
+      "plural": {
+        "kind": "COUNT",
+        "forms": [
+          "Straßen"
+        ]
+      }
+    },
+    {
+      "id": "voc-tag-noun",
+      "level": "A1_1",
+      "lemma": "Tag",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "ipa": "[taːk]",
+      "respelling": "TAAHK",
+      "meaning": "day",
+      "plural": {
+        "kind": "COUNT",
+        "forms": [
+          "Tage"
+        ]
+      }
+    },
+    {
+      "id": "voc-bahnhof-noun",
+      "level": "A1_1",
+      "lemma": "Bahnhof",
+      "partOfSpeech": "noun",
+      "article": "der",
+      "ipa": "[ˈbaːnˌhoːf]",
+      "respelling": "BAAHN-hohf",
+      "meaning": "train station",
+      "plural": {
+        "kind": "COUNT",
+        "forms": [
+          "Bahnhöfe"
+        ]
+      }
+    },
+    {
+      "id": "voc-haus-noun",
+      "level": "A1_1",
+      "lemma": "Haus",
+      "partOfSpeech": "noun",
+      "article": "das",
+      "ipa": "[haʊ̯s]",
+      "respelling": "HOWS",
+      "meaning": "house",
+      "plural": {
+        "kind": "COUNT",
+        "forms": [
+          "Häuser"
+        ]
+      }
+    },
+    {
+      "id": "voc-sein-verb",
+      "level": "A1_1",
+      "lemma": "sein",
+      "partOfSpeech": "verb",
+      "ipa": "[zaɪ̯n]",
+      "respelling": "ZEYEN",
+      "meaning": "to be"
+    },
+    {
+      "id": "voc-haben-verb",
+      "level": "A1_1",
+      "lemma": "haben",
+      "partOfSpeech": "verb",
+      "ipa": "[ˈhaːbn̩]",
+      "respelling": "HAAH-buhn",
+      "meaning": "to have"
+    },
+    {
+      "id": "voc-kommen-verb",
+      "level": "A1_1",
+      "lemma": "kommen",
+      "partOfSpeech": "verb",
+      "ipa": "[ˈkɔmən]",
+      "respelling": "KAW-muhn",
+      "meaning": "to come"
+    },
+    {
+      "id": "voc-gehen-verb",
+      "level": "A1_1",
+      "lemma": "gehen",
+      "partOfSpeech": "verb",
+      "ipa": "[ˈɡeːən]",
+      "respelling": "GAY-uhn",
+      "meaning": "to go on foot"
+    },
+    {
+      "id": "voc-lernen-verb",
+      "level": "A1_1",
+      "lemma": "lernen",
+      "partOfSpeech": "verb",
+      "ipa": "[ˈlɛʁnən]",
+      "respelling": "LEHR-nuhn",
+      "meaning": "to learn"
+    },
+    {
+      "id": "voc-sprechen-verb",
+      "level": "A1_1",
+      "lemma": "sprechen",
+      "partOfSpeech": "verb",
+      "ipa": "[ˈʃpʁɛçn̩]",
+      "respelling": "SHPREH-hyuhn",
+      "meaning": "to speak"
+    }
+  ],
+  "singularArticles": [
+    {
+      "id": "voc-buch-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Buch (book)",
+      "article": "das"
+    },
+    {
+      "id": "voc-bus-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Bus (bus)",
+      "article": "der"
+    },
+    {
+      "id": "voc-bett-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Bett (bed)",
+      "article": "das"
+    },
+    {
+      "id": "voc-hund-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Hund (dog)",
+      "article": "der"
+    },
+    {
+      "id": "voc-tuer-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Tür (door)",
+      "article": "die"
+    },
+    {
+      "id": "voc-auto-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Auto (car)",
+      "article": "das"
+    },
+    {
+      "id": "voc-tisch-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Tisch (table)",
+      "article": "der"
+    },
+    {
+      "id": "voc-stadt-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Stadt (town or city)",
+      "article": "die"
+    },
+    {
+      "id": "voc-uhr-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Uhr (clock or watch)",
+      "article": "die"
+    },
+    {
+      "id": "voc-fenster-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Fenster (window)",
+      "article": "das"
+    },
+    {
+      "id": "voc-strasse-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Straße (street)",
+      "article": "die"
+    },
+    {
+      "id": "voc-tag-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Tag (day)",
+      "article": "der"
+    },
+    {
+      "id": "voc-bahnhof-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Bahnhof (train station)",
+      "article": "der"
+    },
+    {
+      "id": "voc-haus-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Haus (house)",
+      "article": "das"
+    },
+    {
+      "id": "voc-telefon-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Telefon (telephone)",
+      "article": "das"
+    },
+    {
+      "id": "voc-montag-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Montag (Monday)",
+      "article": "der"
+    },
+    {
+      "id": "voc-dienstag-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Dienstag (Tuesday)",
+      "article": "der"
+    },
+    {
+      "id": "voc-mittwoch-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Mittwoch (Wednesday)",
+      "article": "der"
+    },
+    {
+      "id": "voc-donnerstag-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Donnerstag (Thursday)",
+      "article": "der"
+    },
+    {
+      "id": "voc-freitag-noun",
+      "prompt": "Choose the definite article for the singular noun in the nominative. ___ Freitag (Friday)",
+      "article": "der"
+    }
+  ]
+}

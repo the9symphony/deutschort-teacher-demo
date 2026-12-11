@@ -1,0 +1,1017 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "kind": "gender",
+      "repo": "gambolputty/german-nouns",
+      "commit": "da71a2bc519b952b28c9b0b80971cff6efb508f6",
+      "date": "2024-12-29T00:55:14Z",
+      "data": "german_nouns/nouns.csv",
+      "license": "LICENSE",
+      "sha256": "7B34CA76BB753FA5D3D2B683ECC987824AE874B375AC999A797074FAFBA2768E",
+      "bytes": 20194356,
+      "id": "gender",
+      "licenseId": "CC-BY-SA-4.0"
+    },
+    {
+      "kind": "ipa",
+      "repo": "devio-at/german-ipa-dict",
+      "commit": "a08113e0ab80f049b625fc360196491f56243ca1",
+      "date": "2023-02-22T21:16:46Z",
+      "data": "de_dewikt.csv",
+      "license": "LICENSE.md",
+      "sha256": "1021FA07108658E4837388229D1E9B3E12A2D88E9A4009FCB548AA3D60DAA699",
+      "bytes": 31638119,
+      "id": "ipa",
+      "licenseId": "CC-BY-SA-4.0"
+    },
+    {
+      "id": "german-gsd",
+      "repo": "UniversalDependencies/UD_German-GSD",
+      "commit": "d47d56779e81203ec7a9e3460c7f5afa9f711269",
+      "files": {
+        "de_gsd-ud-dev.conllu": "11bd2515df2b6487833f11c2d237b8f10318c4cd2643276600242b6b2666c185",
+        "de_gsd-ud-test.conllu": "9d6776ee3a9a4897bac0b015aa78533f577f19595fb0af66b91178d1f900465f",
+        "de_gsd-ud-train.conllu": "cb1326edce0e4f61847416235611ae6a15d0fed9c8e403c355a1edd9a23b2c77"
+      },
+      "licenseId": "CC-BY-SA-4.0"
+    }
+  ],
+  "entries": {
+    "voc-tag-noun": {
+      "lemma": "Tag",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Tag",
+      "lexical": {
+        "kind": "pinned-german-wiktionary-exports",
+        "genderSource": "gender",
+        "pronunciationSource": "ipa"
+      },
+      "genderRows": [
+        {
+          "line": 86137,
+          "pos": "Substantiv",
+          "genus": {
+            "genus": "m"
+          },
+          "singular": {
+            "nominativ singular": "Tag"
+          }
+        },
+        {
+          "line": 86138,
+          "pos": "Substantiv",
+          "genus": {
+            "genus": "n"
+          },
+          "singular": {
+            "nominativ singular": "Tag"
+          }
+        },
+        {
+          "line": 86139,
+          "pos": "Substantiv",
+          "genus": {
+            "genus": "m"
+          },
+          "singular": {
+            "nominativ singular": "Tag"
+          }
+        }
+      ],
+      "ipaRows": [
+        {
+          "line": 250055,
+          "transcription": "/taːk/"
+        },
+        {
+          "line": 250056,
+          "transcription": "/tæɡ/"
+        },
+        {
+          "line": 250057,
+          "transcription": "/tɛk/"
+        }
+      ],
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 173,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "standardFormReview": {
+        "ipa": "taːk",
+        "article": "der",
+        "reason": "Day sense. The borrowed computing term has a different pronunciation and article.",
+        "source": "https://de.wiktionary.org/w/index.php?title=Tag&oldid=10651545",
+        "checked": "2026-12-03",
+        "sourceRevision": "10651545",
+        "revisionTimestamp": "2026-05-02T06:30:31Z"
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-bus-noun": {
+      "lemma": "Bus",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Bus",
+      "lexical": {
+        "kind": "pinned-german-wiktionary-exports",
+        "genderSource": "gender",
+        "pronunciationSource": "ipa"
+      },
+      "genderRows": [
+        {
+          "line": 14847,
+          "pos": "Substantiv",
+          "genus": {
+            "genus": "m"
+          },
+          "singular": {
+            "nominativ singular": "Bus"
+          }
+        },
+        {
+          "line": 14848,
+          "pos": "Substantiv",
+          "genus": {
+            "genus 1": "f",
+            "genus 2": "m"
+          },
+          "singular": {
+            "nominativ singular 1": "Bus",
+            "nominativ singular 2": "Bus"
+          }
+        },
+        {
+          "line": 14849,
+          "pos": "Substantiv",
+          "genus": {
+            "genus": "m"
+          },
+          "singular": {
+            "nominativ singular": "Bus"
+          }
+        },
+        {
+          "line": 14850,
+          "pos": "Substantiv",
+          "genus": {
+            "genus": "m"
+          },
+          "singular": {
+            "nominativ singular": "Bus"
+          }
+        }
+      ],
+      "ipaRows": [
+        {
+          "line": 43084,
+          "transcription": "/buːs/"
+        },
+        {
+          "line": 43085,
+          "transcription": "/bœs/"
+        },
+        {
+          "line": 43086,
+          "transcription": "/bʊs/"
+        },
+        {
+          "line": 43087,
+          "transcription": "/bʌs/"
+        }
+      ],
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-train.conllu",
+            "line": 662,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "standardFormReview": {
+        "ipa": "bʊs",
+        "article": "der",
+        "reason": "Public transport sense. The electronics term has a separate entry.",
+        "source": "https://de.wiktionary.org/w/index.php?title=Bus&oldid=10701616",
+        "checked": "2026-12-03",
+        "sourceRevision": "10701616",
+        "revisionTimestamp": "2026-06-21T16:47:19Z"
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-telefon-noun": {
+      "lemma": "Telefon",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Telefon",
+      "lexical": {
+        "kind": "pinned-german-wiktionary-exports",
+        "genderSource": "gender",
+        "pronunciationSource": "ipa"
+      },
+      "genderRows": [
+        {
+          "line": 87039,
+          "pos": "Substantiv",
+          "genus": {
+            "genus": "n"
+          },
+          "singular": {
+            "nominativ singular": "Telefon"
+          }
+        }
+      ],
+      "ipaRows": [
+        {
+          "line": 252684,
+          "transcription": "/teleˈfoːn/"
+        },
+        {
+          "line": 252685,
+          "transcription": "/ˈteːlefoːn/"
+        },
+        {
+          "line": 252686,
+          "transcription": "/ˈteːləfoːn/"
+        }
+      ],
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 1800,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "standardFormReview": {
+        "ipa": "teleˈfoːn",
+        "article": "das",
+        "reason": "One documented Standard German stress and vowel pattern for the device.",
+        "source": "https://de.wiktionary.org/w/index.php?title=Telefon&oldid=10679791",
+        "checked": "2026-12-03",
+        "sourceRevision": "10679791",
+        "revisionTimestamp": "2026-05-27T19:19:46Z"
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-montag-noun": {
+      "lemma": "Montag",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Montag",
+      "lexical": {
+        "kind": "pinned-german-wiktionary-exports",
+        "genderSource": "gender",
+        "pronunciationSource": "ipa"
+      },
+      "genderRows": [
+        {
+          "line": 58056,
+          "pos": "Substantiv",
+          "genus": {
+            "genus": "m"
+          },
+          "singular": {
+            "nominativ singular": "Montag"
+          }
+        },
+        {
+          "line": 58057,
+          "pos": "Nachname,Substantiv",
+          "genus": {},
+          "singular": {}
+        }
+      ],
+      "ipaRows": [
+        {
+          "line": 168672,
+          "transcription": "/ˈmoːntaːk/"
+        },
+        {
+          "line": 168673,
+          "transcription": "/ˈmoːnˌtaːk/"
+        }
+      ],
+      "posEvidence": {
+        "status": "editorial"
+      },
+      "standardFormReview": {
+        "ipa": "ˈmoːnˌtaːk",
+        "reason": "Select one attested form across secondary stress and common unstressed nasal variants.",
+        "source": "pinned-ipa-export"
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-dienstag-noun": {
+      "lemma": "Dienstag",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Dienstag",
+      "lexical": {
+        "kind": "pinned-german-wiktionary-exports",
+        "genderSource": "gender",
+        "pronunciationSource": "ipa"
+      },
+      "genderRows": [
+        {
+          "line": 18497,
+          "pos": "Substantiv",
+          "genus": {
+            "genus": "m"
+          },
+          "singular": {
+            "nominativ singular": "Dienstag"
+          }
+        },
+        {
+          "line": 18498,
+          "pos": "Nachname,Substantiv",
+          "genus": {},
+          "singular": {}
+        }
+      ],
+      "ipaRows": [
+        {
+          "line": 52739,
+          "transcription": "/ˈdiːnsˌtaːk/"
+        }
+      ],
+      "posEvidence": {
+        "status": "editorial"
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-mittwoch-noun": {
+      "lemma": "Mittwoch",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Mittwoch",
+      "lexical": {
+        "kind": "pinned-german-wiktionary-exports",
+        "genderSource": "gender",
+        "pronunciationSource": "ipa"
+      },
+      "genderRows": [
+        {
+          "line": 57595,
+          "pos": "Substantiv",
+          "genus": {
+            "genus": "m"
+          },
+          "singular": {
+            "nominativ singular": "Mittwoch"
+          }
+        },
+        {
+          "line": 57596,
+          "pos": "Nachname,Substantiv",
+          "genus": {},
+          "singular": {}
+        }
+      ],
+      "ipaRows": [
+        {
+          "line": 167363,
+          "transcription": "/ˈmɪtˌvɔx/"
+        }
+      ],
+      "posEvidence": {
+        "status": "editorial"
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-donnerstag-noun": {
+      "lemma": "Donnerstag",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Donnerstag",
+      "lexical": {
+        "kind": "pinned-german-wiktionary-exports",
+        "genderSource": "gender",
+        "pronunciationSource": "ipa"
+      },
+      "genderRows": [
+        {
+          "line": 19204,
+          "pos": "Substantiv",
+          "genus": {
+            "genus": "m"
+          },
+          "singular": {
+            "nominativ singular": "Donnerstag"
+          }
+        },
+        {
+          "line": 19205,
+          "pos": "Nachname,Substantiv",
+          "genus": {},
+          "singular": {}
+        }
+      ],
+      "ipaRows": [
+        {
+          "line": 54700,
+          "transcription": "/ˈdɔnɐsˌtaːk/"
+        }
+      ],
+      "posEvidence": {
+        "status": "editorial"
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-freitag-noun": {
+      "lemma": "Freitag",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Freitag",
+      "lexical": {
+        "kind": "pinned-german-wiktionary-exports",
+        "genderSource": "gender",
+        "pronunciationSource": "ipa"
+      },
+      "genderRows": [
+        {
+          "line": 28480,
+          "pos": "Substantiv",
+          "genus": {
+            "genus": "m"
+          },
+          "singular": {
+            "nominativ singular": "Freitag"
+          }
+        },
+        {
+          "line": 28481,
+          "pos": "Substantiv",
+          "genus": {
+            "genus": "m"
+          },
+          "singular": {
+            "nominativ singular": "Freitag"
+          }
+        },
+        {
+          "line": 28482,
+          "pos": "Nachname,Substantiv",
+          "genus": {},
+          "singular": {}
+        }
+      ],
+      "ipaRows": [
+        {
+          "line": 82258,
+          "transcription": "/ˈfʁaɪ̯taːk/"
+        }
+      ],
+      "posEvidence": {
+        "status": "editorial"
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-uhr-noun": {
+      "lemma": "Uhr",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Uhr",
+      "lexical": {
+        "kind": "frozen-wortwerk-core",
+        "nounId": "uhr",
+        "genderReference": "https://de.wiktionary.org/w/index.php?title=Uhr&oldid=10811570",
+        "pronunciationReference": "https://de.wiktionary.org/w/index.php?title=Uhr&oldid=10811570"
+      },
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 923,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-stadt-noun": {
+      "lemma": "Stadt",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Stadt",
+      "lexical": {
+        "kind": "frozen-wortwerk-core",
+        "nounId": "stadt",
+        "genderReference": "https://de.wiktionary.org/w/index.php?title=Stadt&oldid=10807548",
+        "pronunciationReference": "https://de.wiktionary.org/w/index.php?title=Stadt&oldid=10807548"
+      },
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 202,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-auto-noun": {
+      "lemma": "Auto",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Auto",
+      "lexical": {
+        "kind": "frozen-wortwerk-core",
+        "nounId": "auto",
+        "genderReference": "https://de.wiktionary.org/w/index.php?title=Auto&oldid=10687507",
+        "pronunciationReference": "https://de.wiktionary.org/w/index.php?title=Auto&oldid=10687507"
+      },
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 8211,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-hund-noun": {
+      "lemma": "Hund",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Hund",
+      "lexical": {
+        "kind": "frozen-wortwerk-core",
+        "nounId": "hund",
+        "genderReference": "https://de.wiktionary.org/w/index.php?title=Hund&oldid=10821800",
+        "pronunciationReference": "https://de.wiktionary.org/w/index.php?title=Hund&oldid=10821800"
+      },
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 223,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-strasse-noun": {
+      "lemma": "Straße",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Straße",
+      "lexical": {
+        "kind": "checked-wortwerk-expansion",
+        "nounId": "strasse",
+        "evidence": "content/singular-articles-expansion-staging/provenance.json",
+        "genderRows": [
+          {
+            "line": 84359,
+            "pos": "Substantiv",
+            "genus": {
+              "genus": "f"
+            },
+            "nominativSingular": {
+              "nominativ singular": "Straße"
+            }
+          }
+        ],
+        "ipaRows": [
+          {
+            "line": 244688,
+            "transcription": "/ˈʃtʁaːsə/"
+          }
+        ]
+      },
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 7454,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-bahnhof-noun": {
+      "lemma": "Bahnhof",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Bahnhof",
+      "lexical": {
+        "kind": "checked-wortwerk-expansion",
+        "nounId": "bahnhof",
+        "evidence": "content/singular-articles-expansion-staging/provenance.json",
+        "genderRows": [
+          {
+            "line": 8450,
+            "pos": "Substantiv",
+            "genus": {
+              "genus": "m"
+            },
+            "nominativSingular": {
+              "nominativ singular": "Bahnhof"
+            }
+          }
+        ],
+        "ipaRows": [
+          {
+            "line": 23917,
+            "transcription": "/ˈbaːnˌhoːf/"
+          }
+        ]
+      },
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 5895,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-bett-noun": {
+      "lemma": "Bett",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Bett",
+      "lexical": {
+        "kind": "frozen-wortwerk-core",
+        "nounId": "bett",
+        "genderReference": "https://de.wiktionary.org/w/index.php?title=Bett&oldid=10843654",
+        "pronunciationReference": "https://de.wiktionary.org/w/index.php?title=Bett&oldid=10843654"
+      },
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-test.conllu",
+            "line": 5349,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-tisch-noun": {
+      "lemma": "Tisch",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Tisch",
+      "lexical": {
+        "kind": "frozen-wortwerk-core",
+        "nounId": "tisch",
+        "genderReference": "https://de.wiktionary.org/w/index.php?title=Tisch&oldid=10765537",
+        "pronunciationReference": "https://de.wiktionary.org/w/index.php?title=Tisch&oldid=10765537"
+      },
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-test.conllu",
+            "line": 362,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-fenster-noun": {
+      "lemma": "Fenster",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Fenster",
+      "lexical": {
+        "kind": "frozen-wortwerk-core",
+        "nounId": "fenster",
+        "genderReference": "https://de.wiktionary.org/w/index.php?title=Fenster&oldid=10699059",
+        "pronunciationReference": "https://de.wiktionary.org/w/index.php?title=Fenster&oldid=10699059"
+      },
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-train.conllu",
+            "line": 5875,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-tuer-noun": {
+      "lemma": "Tür",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Tür",
+      "lexical": {
+        "kind": "frozen-wortwerk-core",
+        "nounId": "tuer",
+        "genderReference": "https://de.wiktionary.org/w/index.php?title=T%C3%BCr&oldid=10703655",
+        "pronunciationReference": "https://de.wiktionary.org/w/index.php?title=T%C3%BCr&oldid=10703655"
+      },
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-test.conllu",
+            "line": 2489,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-haus-noun": {
+      "lemma": "Haus",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Haus",
+      "lexical": {
+        "kind": "checked-wortwerk-expansion",
+        "nounId": "haus",
+        "evidence": "content/singular-articles-expansion-staging/provenance.json",
+        "genderRows": [
+          {
+            "line": 36532,
+            "pos": "Substantiv",
+            "genus": {
+              "genus": "n"
+            },
+            "nominativSingular": {
+              "nominativ singular": "Haus"
+            }
+          }
+        ],
+        "ipaRows": [
+          {
+            "line": 106959,
+            "transcription": "/haʊ̯s/"
+          }
+        ]
+      },
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 970,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-buch-noun": {
+      "lemma": "Buch",
+      "partOfSpeech": "noun",
+      "headword": "https://de.wiktionary.org/wiki/Buch",
+      "lexical": {
+        "kind": "frozen-wortwerk-core",
+        "nounId": "buch",
+        "genderReference": "https://de.wiktionary.org/w/index.php?title=Buch&oldid=10739328",
+        "pronunciationReference": "https://de.wiktionary.org/w/index.php?title=Buch&oldid=10739328"
+      },
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-train.conllu",
+            "line": 19014,
+            "upos": "NOUN"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-sein-verb": {
+      "lemma": "sein",
+      "partOfSpeech": "verb",
+      "headword": "https://de.wiktionary.org/wiki/sein",
+      "lexical": {
+        "kind": "pinned-german-wiktionary-exports",
+        "pronunciationSource": "ipa"
+      },
+      "ipaRows": [
+        {
+          "line": 683597,
+          "transcription": "/zaɪ̯n/"
+        }
+      ],
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 4,
+            "upos": "AUX"
+          },
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 802,
+            "upos": "VERB"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-haben-verb": {
+      "lemma": "haben",
+      "partOfSpeech": "verb",
+      "headword": "https://de.wiktionary.org/wiki/haben",
+      "lexical": {
+        "kind": "pinned-german-wiktionary-exports",
+        "pronunciationSource": "ipa"
+      },
+      "ipaRows": [
+        {
+          "line": 509752,
+          "transcription": "/ˈhaːbm̩/"
+        },
+        {
+          "line": 509753,
+          "transcription": "/ˈhaːbn̩/"
+        }
+      ],
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 132,
+            "upos": "AUX"
+          },
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 13,
+            "upos": "VERB"
+          }
+        ]
+      },
+      "standardFormReview": {
+        "ipa": "ˈhaːbn̩",
+        "reason": "Select one attested form across secondary stress and common unstressed nasal variants.",
+        "source": "pinned-ipa-export"
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-gehen-verb": {
+      "lemma": "gehen",
+      "partOfSpeech": "verb",
+      "headword": "https://de.wiktionary.org/wiki/gehen",
+      "lexical": {
+        "kind": "pinned-german-wiktionary-exports",
+        "pronunciationSource": "ipa"
+      },
+      "ipaRows": [
+        {
+          "line": 485157,
+          "transcription": "/ˈɡeːən/"
+        }
+      ],
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 465,
+            "upos": "VERB"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-kommen-verb": {
+      "lemma": "kommen",
+      "partOfSpeech": "verb",
+      "headword": "https://de.wiktionary.org/wiki/kommen",
+      "lexical": {
+        "kind": "pinned-german-wiktionary-exports",
+        "pronunciationSource": "ipa"
+      },
+      "ipaRows": [
+        {
+          "line": 564551,
+          "transcription": "/ˈkɔmən/"
+        }
+      ],
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 627,
+            "upos": "VERB"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-sprechen-verb": {
+      "lemma": "sprechen",
+      "partOfSpeech": "verb",
+      "headword": "https://de.wiktionary.org/wiki/sprechen",
+      "lexical": {
+        "kind": "pinned-german-wiktionary-exports",
+        "pronunciationSource": "ipa"
+      },
+      "ipaRows": [
+        {
+          "line": 694131,
+          "transcription": "/ˈʃpʁɛçn̩/"
+        }
+      ],
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 99,
+            "upos": "VERB"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    },
+    "voc-lernen-verb": {
+      "lemma": "lernen",
+      "partOfSpeech": "verb",
+      "headword": "https://de.wiktionary.org/wiki/lernen",
+      "lexical": {
+        "kind": "pinned-german-wiktionary-exports",
+        "pronunciationSource": "ipa"
+      },
+      "ipaRows": [
+        {
+          "line": 582042,
+          "transcription": "/ˈlɛʁnən/"
+        }
+      ],
+      "posEvidence": {
+        "status": "corpus-and-editorial",
+        "attestations": [
+          {
+            "file": "de_gsd-ud-dev.conllu",
+            "line": 1681,
+            "upos": "VERB"
+          }
+        ]
+      },
+      "gloss": "original Wortwerk copy",
+      "respelling": "Wortwerk English approximation",
+      "reviewStatus": "draft"
+    }
+  }
+}

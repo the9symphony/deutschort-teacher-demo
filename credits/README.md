@@ -1,0 +1,7 @@
+# Lexical data credits
+
+The demo uses a reduced A1.1 selection from Project Wortwerk, Vocabulary A1 v1 (3 December 2026). This adaptation includes the selected vocabulary and noun-article facts, with some plural forms added; it does not include the original deck ordering, the full deck, or the original source corpora. The adapted lexical data is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). That license does not apply to the Android app code.
+
+Credit German Wiktionary contributors and the individual entry histories linked in the [per-card provenance](vocabulary-provenance.json); gambolputty and the [german-nouns contributors](https://github.com/gambolputty/german-nouns/tree/da71a2bc519b952b28c9b0b80971cff6efb508f6) for gender and plural evidence; devio-at and the [german-ipa-dict contributors](https://github.com/devio-at/german-ipa-dict/tree/a08113e0ab80f049b625fc360196491f56243ca1) for phonetic evidence; and Slav Petrov, Wolfgang Seeker, Ryan McDonald, Joakim Nivre, Daniel Zeman, Adriane Boyd, Verena Blaschke, and the [Universal Dependencies German GSD contributors](https://github.com/UniversalDependencies/UD_German-GSD) for POS corroboration (see the pinned data link in provenance). The pronunciation evidence and references are listed separately.
+
+The vocabulary English glosses, English pronunciation aids, and exercises were adapted by Project Wortwerk. No Goethe sample sentences, audio, or PDFs are included. Deutschort is not affiliated with Goethe-Institut.
